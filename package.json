@@ -1,0 +1,43 @@
+{
+  "name": "agent-argv",
+  "version": "0.1.0",
+  "description": "Structured command execution for AI agents without shell quoting by default.",
+  "type": "module",
+  "bin": {
+    "agent-argv": "./dist/src/cli.js"
+  },
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "files": [
+    "dist/src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "keywords": [
+    "agent",
+    "argv",
+    "shell",
+    "quoting",
+    "executor",
+    "ai"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lucasaugustodev/agent-argv.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lucasaugustodev/agent-argv/issues"
+  },
+  "homepage": "https://github.com/lucasaugustodev/agent-argv#readme",
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.0"
+  }
+}

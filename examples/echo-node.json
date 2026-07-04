@@ -1,0 +1,8 @@
+{
+  "program": "node",
+  "args": [
+    "-e",
+    "console.log(JSON.stringify(process.argv[1]))",
+    "hello \"quoted\" world & $value | pipe"
+  ]
+}
