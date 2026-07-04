@@ -4,7 +4,7 @@
   "description": "Structured command execution for AI agents without shell quoting by default.",
   "type": "module",
   "bin": {
-    "agent-argv": "./dist/src/cli.js"
+    "agent-argv": "dist/src/cli.js"
   },
   "main": "./dist/src/index.js",
   "types": "./dist/src/index.d.ts",
