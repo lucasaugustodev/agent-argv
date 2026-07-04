@@ -119,3 +119,7 @@ Example `command.json`:
   "args": ["-e", "console.log(process.argv[1])", "hello quoted world"]
 }
 ```
+
+## Agent Skill
+
+This repository includes [SKILL.md](./SKILL.md), a concise usage guide for coding agents. Copy or install the repository as a skill when you want agents to prefer structured argv, preview commands before risky execution, and avoid fragile shell quoting by default.
